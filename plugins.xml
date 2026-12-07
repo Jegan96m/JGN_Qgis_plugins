@@ -2,7 +2,7 @@
 <plugins>
   <pyqgis_plugin name="JGN Tools" version="1.7.2">
     <description>A suite of self-developed tools designed to enhance QGIS capabilities, automate specialised tasks, and provide additional functionalities beyond the standard QGIS tools.</description>
-    <version>1.7.2</version>
+    <version>1.7.3</version>
     <qgis_minimum_version>3.00</qgis_minimum_version>
     <qgis_maximum_version>4.99</qgis_maximum_version>
     <file_name>JGN_Tools_QGIS_Plugins.1.7.2.zip</file_name>
